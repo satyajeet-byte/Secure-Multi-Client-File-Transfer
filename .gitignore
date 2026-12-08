@@ -221,3 +221,41 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==========================================
+# Secure Multi-Client File Transfer
+# ==========================================
+
+# User database and authentication data
+/server/users.json
+/server/users.json.tmp
+
+# Server TLS certificates and private keys
+/certificates/*.crt
+/certificates/*.key
+
+# RSA keys and cryptographic material
+*.pem
+/client/keys/*
+!/client/keys/.gitkeep
+
+# Server uploaded files
+/server/storage/*
+!/server/storage/.gitkeep
+
+# Client downloaded files
+!/client/downloads/
+/client/downloads/*
+!/client/downloads/.gitkeep
+
+# Encrypted runtime files
+*.enc
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
